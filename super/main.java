@@ -13,7 +13,7 @@ class Subclass extends Superclass {
 
     void printNumber() {
         System.out.println(number);
-        // System.out.println(super.number);
+        System.out.println(super.number);
     }
 }
 

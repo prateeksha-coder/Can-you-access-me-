@@ -15,8 +15,8 @@ class child extends Parent {
 class Main {
     public static void main(String[] args) {
 
-        child kid = new child();
-        // kid.privateMethod();
+        //child kid = new child();
+        child.privateMethod();
 
         System.out.println("Hello world!");
     }

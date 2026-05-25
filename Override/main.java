@@ -15,7 +15,8 @@ class Child extends Parent {
 class Main {
     public static void main(String[] args) {
         Parent p = new Child(); // for calling hello from child
-        // Parent p = new Parent(); //for calling hello from parent
+        Parent p1 = new Parent(); // for calling hello from parent
         p.sayHello();
+        p1.sayHello();
     }
 }
